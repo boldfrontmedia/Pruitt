@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pruitt Lawn Care & Landscaping | Shelbyville, TN | Call +1 (931) 212-7991</title>
+    <meta name="description" content="Pruitt Lawn Care & Landscaping offers professional mowing, landscaping, and yard maintenance in Shelbyville, TN. Licensed, insured, and highly recommended. Get a free quote today!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #1e4620; /* Deep Hunter Green */
+            --secondary: #4c9540; /* Grass Green */
+            --accent: #ff9f1c; /* High-Visibility Orange for CTAs */
+            --light: #f4f7f4;
+            --dark: #1a1a1a;
+            --white: #ffffff;
+            --shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; color: var(--dark); line-height: 1.6; background-color: var(--white); }
+        
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; text-transform: uppercase; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Buttons */
+        .btn { display: inline-block; padding: 16px 32px; border-radius: 5px; text-decoration: none; font-weight: 800; transition: 0.3s; border: none; cursor: pointer; text-align: center; }
+        .btn-accent { background: var(--accent); color: var(--dark); box-shadow: 0 4px 0 #cc7e14; }
+        .btn-accent:hover { background: #f08a00; transform: translateY(-2px); }
+        .btn-white { background: var(--white); color: var(--primary); }
+        .btn-white:hover { background: var(--light); }
+
+        /* Sticky Header */
+        header { background: var(--white); padding: 12px 0; position: sticky; top: 0; z-index: 1000; box-shadow: var(--shadow); }
+        .nav-flex { display: flex; justify-content: space-between; align-items: center; }
+        .logo { text-decoration: none; color: var(--primary); }
+        .logo-text { font-size: 1.4rem; font-weight: 800; display: block; line-height: 1; }
+        .logo-sub { font-size: 0.75rem; color: #666; font-weight: 600; }
+        .nav-right { display: flex; align-items: center; gap: 25px; }
+        .nav-phone { color: var(--primary); font-weight: 700; text-decoration: none; font-size: 1.1rem; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1558905619-17153c2462b2?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; color: var(--white); padding: 100px 0; text-align: center; }
+        .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 20px; line-height: 1.1; }
+        .hero p { font-size: 1.2rem; margin-bottom: 35px; max-width: 800px; margin-left: auto; margin-right: auto; }
+        .trust-tag { background: var(--secondary); color: white; padding: 6px 15px; border-radius: 50px; font-size: 0.9rem; font-weight: 700; display: inline-block; margin-bottom: 20px; }
+        .hero-btns { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+
+        /* Services */
+        .services { padding: 80px 0; background: var(--light); }
+        .section-head { text-align: center; margin-bottom: 50px; }
+        .section-head h2 { font-size: 2.5rem; color: var(--primary); margin-bottom: 10px; }
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .service-card { background: var(--white); padding: 35px; border-radius: 8px; box-shadow: var(--shadow); transition: 0.3s; }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-card i { font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px; }
+
+        /* Why Choose Us */
+        .why { padding: 80px 0; }
+        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; text-align: center; }
+        .why-item i { font-size: 3rem; color: var(--accent); margin-bottom: 15px; }
+
+        /* Reviews */
+        .reviews { background: var(--primary); color: var(--white); padding: 80px 0; }
+        .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .review-card { background: rgba(255,255,255,0.05); padding: 30px; border-radius: 10px; border-top: 4px solid var(--accent); }
+        .stars { color: var(--accent); margin-bottom: 15px; }
+        .reviewer { font-weight: 700; margin-top: 15px; display: block; color: var(--accent); }
+
+        /* Contact Section */
+        .contact-section { padding: 80px 0; }
+        .contact-flex { display: flex; gap: 50px; flex-wrap: wrap; }
+        .contact-text { flex: 1; min-width: 300px; }
+        .contact-form { flex: 1; min-width: 300px; background: var(--white); padding: 40px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 1px solid #eee; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 700; }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; }
+
+        /* Mobile Floating Button */
+        .mobile-call { display: none; position: fixed; bottom: 0; left: 0; width: 100%; background: var(--accent); color: var(--dark); text-align: center; padding: 18px; font-weight: 800; text-decoration: none; z-index: 2000; font-size: 1.2rem; }
+
+        /* Footer */
+        footer { background: #111; color: #999; padding: 60px 0 20px; text-align: center; }
+        .footer-logo { color: var(--white); font-size: 1.5rem; font-weight: 800; margin-bottom: 10px; display: block; }
+        .footer-links { margin: 20px 0; }
+        .footer-links a { color: #ccc; margin: 0 15px; text-decoration: none; }
+
+        @media (max-width: 768px) {
+            .nav-right { display: none; }
+            .mobile-call { display: block; }
+            body { padding-bottom: 60px; }
+            .hero h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="nav-flex">
+                <a href="#" class="logo">
+                    <span class="logo-text">PRUITT LAWN CARE</span>
+                    <span class="logo-sub">Professional Landscaping in Shelbyville</span>
+                </a>
+                <div class="nav-right">
+                    <a href="tel:+19312127991" class="nav-phone"><i class="fa fa-phone"></i> +1 (931) 212-7991</a>
+                    <a href="#quote" class="btn btn-accent" style="padding: 10px 20px;">FREE QUOTE</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="trust-tag"><i class="fa fa-shield-check"></i> LICENSED & INSURED | SERVING SHELBYVILLE SINCE [YEAR]</div>
+            <h1>Reliable Lawn Care & Landscaping in Shelbyville, TN</h1>
+            <p>Don't spend your weekends working in the dirt. Let Jeffrey and the team at Pruitt Lawn Care handle your mowing, landscaping, and yard maintenance with professional precision.</p>
+            <div class="hero-btns">
+                <a href="tel:+19312127991" class="btn btn-accent"><i class="fa fa-phone"></i> CALL +1 (931) 212-7991</a>
+                <a href="#quote" class="btn btn-white">REQUEST A FREE QUOTE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-head">
+                <h2>Our Professional Services</h2>
+                <p>Quality work you can depend on, every single time.</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-card">
+                    <i class="fa fa-cut"></i>
+                    <h3>Precision Mowing</h3>
+                    <p>Professional cutting, string trimming, and power blowing for residential and commercial properties.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa fa-seedling"></i>
+                    <h3>Landscaping</h3>
+                    <p>Flower bed design, planting, mulching, and pine straw installation to boost your curb appeal.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa fa-leaf"></i>
+                    <h3>Yard Cleanups</h3>
+                    <p>Spring and Fall cleanups, leaf removal, and debris hauling to keep your property looking sharp.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fa fa-tree"></i>
+                    <h3>Hedge Trimming</h3>
+                    <p>Expert pruning and shaping of shrubs and hedges to maintain health and aesthetic beauty.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-item">
+                    <i class="fa fa-check-circle"></i>
+                    <h3>Reliable</h3>
+                    <p>We show up when we say we will. No excuses.</p>
+                </div>
+                <div class="why-item">
+                    <i class="fa fa-star"></i>
+                    <h3>Professional</h3>
+                    <p>Jeffrey takes great pride in every job, large or small.</p>
+                </div>
+                <div class="why-item">
+                    <i class="fa fa-dollar-sign"></i>
+                    <h3>Fair Pricing</h3>
+                    <p>Reasonable rates for high-quality, professional work.</p>
+                </div>
+                <div class="why-item">
+                    <i class="fa fa-heart"></i>
+                    <h3>Locally Owned</h3>
+                    <p>Proudly serving our neighbors in Shelbyville and Bedford County.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews">
+        <div class="container">
+            <div class="section-head">
+                <h2 style="color: white;">What Your Neighbors Say</h2>
+            </div>
+            <div class="review-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Jeffrey has been doing my yard for a couple of years now. He is very responsible shows up when he says he will. Also very reasonable rates. I would definitely recommend him."</p>
+                    <span class="reviewer">- Melinda Edson</span>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Jeffrey is professional, very knowledgeable, and his heart is in it. We just moved to TN and he got our property in great shape. Friendly and reliable, Jeffrey is your guy."</p>
+                    <span class="reviewer">- Kathie Lubey</span>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Jeffrey has been taking care of my yard & landscaping for several years. He is very responsive, does a great job and is very reliable. He is conscientious & takes great pride in his work. Highly recommend!"</p>
+                    <span class="reviewer">- Ann Watt</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/About -->
+    <section id="quote" class="contact-section">
+        <div class="container">
+            <div class="contact-flex">
+                <div class="contact-text">
+                    <h2>Get Your Free Estimate</h2>
+                    <p style="margin: 20px 0;">Hi, I'm <strong>Jeffrey Pruitt</strong>. At Pruitt Lawn Care & Landscaping, we treat your lawn like our own. Whether you need a one-time cleanup or weekly maintenance, we are here to help.</p>
+                    <p><strong>Service Area:</strong></p>
+                    <ul style="list-style: none; margin: 15px 0;">
+                        <li><i class="fa fa-map-marker-alt" style="color: var(--secondary);"></i> Shelbyville, TN</li>
+                        <li><i class="fa fa-map-marker-alt" style="color: var(--secondary);"></i> Bell Buckle, TN</li>
+                        <li><i class="fa fa-map-marker-alt" style="color: var(--secondary);"></i> Wartrace, TN</li>
+                        <li><i class="fa fa-map-marker-alt" style="color: var(--secondary);"></i> All of Bedford County</li>
+                    </ul>
+                    <a href="tel:+19312127991" style="font-size: 1.5rem; color: var(--primary); font-weight: 800; text-decoration: none;">
+                        <i class="fa fa-phone"></i> +1 (931) 212-7991
+                    </a>
+                </div>
+                <div class="contact-form">
+                    <form id="leadForm">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="Your Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Service Needed</label>
+                            <select>
+                                <option>Mowing & Maintenance</option>
+                                <option>Landscaping / Mulching</option>
+                                <option>Yard Cleanup</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="4" placeholder="How can we help?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-accent" style="width: 100%;">GET MY FREE QUOTE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <span class="footer-logo">PRUITT LAWN CARE</span>
+            <p>Shelbyville, TN | +1 (931) 212-7991</p>
+            <div class="footer-links">
+                <a href="#">Home</a>
+                <a href="#services">Services</a>
+                <a href="#quote">Contact</a>
+            </div>
+            <p style="font-size: 0.8rem;">&copy; <script>document.write(new Date().getFullYear())</script> Pruitt Lawn Care & Landscaping. Licensed & Insured. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile CTA -->
+    <a href="tel:+19312127991" class="mobile-call">
+        <i class="fa fa-phone"></i> CALL NOW: +1 (931) 212-7991
+    </a>
+
+    <script>
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you, Jeffrey has received your request and will call you shortly!');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
